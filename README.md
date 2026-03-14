@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Kevin 👋
 
-<!--
-**Kevin-Ibalmea/Kevin-Ibalmea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring CAS actuary focused on:
 
-Here are some ideas to get you started:
+- MAS-I exam (in progress)
+- Building actuarial analytics skills:
+  - Excel, SQL, Power BI, Tableau
+  - R and Python for modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Over the next few months, I'll be adding projects on:
+
+- P&C insurance loss ratios and trends
+- Claims triangles and reserving
+- GLM pricing models
+- Time series analysis for insurance data
+
+Stay tuned — this profile will grow as I learn.
